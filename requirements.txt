@@ -1,0 +1,13 @@
+openai
+langchain-community
+langchain-core
+langchain-groq
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+rank-bm25
+ragas
+datasets
+pypdf
+python-dotenv
+numpy
